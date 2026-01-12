@@ -1,2 +1,2 @@
 # LibraryGh1
-Prezentaciq za Library i Prochie
+Prezentaciq za Library I informaciq
